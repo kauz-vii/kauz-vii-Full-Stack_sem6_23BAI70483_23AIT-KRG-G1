@@ -1,0 +1,297 @@
+{
+  "acne_rosacea": {
+    "description": "A chronic skin condition causing redness, visible blood vessels, and small pus-filled bumps on the face.",
+    "symptoms": [
+      "facial redness",
+      "flushing",
+      "visible blood vessels",
+      "bumps and pimples",
+      "eye irritation",
+      "skin sensitivity"
+    ],
+    "causes": "Unknown primary cause; triggers include spicy food, alcohol, extreme temperatures, stress, and certain skincare products.",
+    "treatment": "Avoid triggers, use gentle skincare, moisturize regularly, use sunscreen. Antibiotics or topical treatments may help.",
+    "when_to_see_doctor": "If symptoms persist, worsen, or affect quality of life. Early treatment prevents progression."
+  },
+  "actinic_keratoses": {
+    "description": "Rough, scaly patches on the skin caused by prolonged sun exposure. Precancerous lesions that can develop into skin cancer.",
+    "symptoms": [
+      "rough, scaly patches",
+      "dry skin",
+      "discolored patches",
+      "itching or tenderness",
+      "flat or slightly raised bumps"
+    ],
+    "causes": "Prolonged or repeated sun exposure; more common in people with fair skin, older age.",
+    "treatment": "Sunscreen with high SPF, protective clothing, cryotherapy, topical medications (imiquimod, diclofenac).",
+    "when_to_see_doctor": "Immediately; these are precancerous and require professional evaluation to prevent skin cancer."
+  },
+  "basal_cell_carcinoma": {
+    "description": "Most common type of skin cancer. Grows slowly and rarely spreads if treated early.",
+    "symptoms": [
+      "pearly or waxy bump",
+      "flesh-colored lesion",
+      "bleeding or crusting",
+      "scar-like appearance",
+      "ulcers"
+    ],
+    "causes": "Prolonged sun exposure, fair skin, genetic predisposition, radiation exposure.",
+    "treatment": "Surgical removal, Mohs micrographic surgery, cryotherapy, topical chemotherapy, or radiation therapy.",
+    "when_to_see_doctor": "Urgently; this is skin cancer and requires immediate medical evaluation and treatment."
+  },
+  "benign_keratosis": {
+    "description": "Common, non-cancerous skin growths that appear as brown, black, or tan warts. Very common with age.",
+    "symptoms": [
+      "waxy or scaly bump",
+      "brown or black coloration",
+      "slightly raised",
+      "harmless appearance",
+      "clusters possible"
+    ],
+    "causes": "Age, genetics, sun exposure (not the primary cause but may accelerate growth).",
+    "treatment": "No treatment needed unless cosmetically bothersome. Removal options: cryotherapy, laser, or surgical excision.",
+    "when_to_see_doctor": "For confirmation and if removal is desired; generally no urgent concern as these are non-cancerous."
+  },
+  "chickenpox": {
+    "description": "Highly contagious viral infection causing itchy blisters, fever, and general malaise. Usually self-limiting in children.",
+    "symptoms": [
+      "fever",
+      "fatigue",
+      "loss of appetite",
+      "itchy blisters",
+      "rash progression from face to body",
+      "headache"
+    ],
+    "causes": "Varicella-zoster virus; spreads through respiratory droplets or direct contact with blisters.",
+    "treatment": "Rest, hydration, acetaminophen or ibuprofen for fever, calamine lotion or baths to reduce itching. Antiviral drugs for high-risk groups.",
+    "when_to_see_doctor": "If fever is very high (>103\u00c2\u00b0F), blisters become infected, respiratory symptoms develop, or in immunocompromised individuals."
+  },
+  "dermatofibroma": {
+    "description": "Common benign skin nodule, often appearing as a firm, raised bump. Usually pink, brown, or red.",
+    "symptoms": [
+      "firm, raised bump",
+      "pink, red, or brown color",
+      "painless",
+      "may be itchy",
+      "typically on legs"
+    ],
+    "causes": "Unknown; possibly result of insect bite or minor skin trauma; more common in women.",
+    "treatment": "No treatment needed unless bothersome. Removal by surgical excision or cryotherapy if cosmetically unwanted.",
+    "when_to_see_doctor": "If changes in appearance, size, or symptoms occur. Generally benign but confirmation is recommended."
+  },
+  "diabetic_retinopathy": {
+    "description": "Eye disease affecting diabetics, causing damage to blood vessels in the retina. Can lead to blindness if untreated.",
+    "symptoms": [
+      "blurred vision",
+      "floaters",
+      "dark spots in vision",
+      "difficulty seeing at night",
+      "eye pain (in advanced stages)"
+    ],
+    "causes": "High blood sugar levels damaging blood vessels in the retina; primarily in uncontrolled diabetes.",
+    "treatment": "Tight blood sugar control, blood pressure management, laser treatment, anti-VEGF injections, vitrectomy if needed.",
+    "when_to_see_doctor": "Immediately if sudden vision changes or floaters; regular eye exams for all diabetics are critical."
+  },
+  "eczema": {
+    "description": "Chronic skin condition causing itchy, inflamed, and sensitive skin. Often starts in childhood but can occur at any age.",
+    "symptoms": [
+      "intense itching",
+      "dry skin",
+      "redness",
+      "small raised bumps",
+      "cracks or flaking",
+      "swelling"
+    ],
+    "causes": "Genetics, immune system dysfunction, environmental triggers (allergens, irritants, stress, weather).",
+    "treatment": "Moisturize frequently, use mild cleansers, avoid triggers, topical corticosteroids or calcineurin inhibitors.",
+    "when_to_see_doctor": "If symptoms worsen, skin becomes infected, or over-the-counter treatments don't help. Regular management is important."
+  },
+  "measles": {
+    "description": "Highly contagious viral infection causing fever, cough, runny nose, and characteristic rash. Preventable by vaccination.",
+    "symptoms": [
+      "high fever",
+      "cough",
+      "runny nose",
+      "red watery eyes",
+      "Koplik spots",
+      "maculopapular rash starting on face"
+    ],
+    "causes": "Measles virus; spreads through respiratory droplets; highly contagious before rash appears.",
+    "treatment": "Supportive care (rest, fluids, fever management), vitamin A supplementation, antibiotics if secondary infections occur.",
+    "when_to_see_doctor": "Immediately; measles requires monitoring for complications like pneumonia or encephalitis. Vaccination is key prevention."
+  },
+  "melanocytic_nevi": {
+    "description": "Common moles formed by accumulation of melanocytes. Usually benign but require monitoring for changes.",
+    "symptoms": [
+      "brown or black spots",
+      "round or oval shape",
+      "uniform color",
+      "may be raised or flat",
+      "typically painless"
+    ],
+    "causes": "Genetic predisposition, sun exposure, age (more common with age).",
+    "treatment": "No treatment needed for benign moles. Monitor for changes using ABCDE rule (Asymmetry, Border, Color, Diameter, Evolving).",
+    "when_to_see_doctor": "If mole changes in size, shape, color, or causes symptoms. Annual skin checks recommended for high-risk individuals."
+  },
+  "melanoma": {
+    "description": "Most dangerous form of skin cancer with high mortality if not caught early. Can metastasize rapidly.",
+    "symptoms": [
+      "asymmetrical mole",
+      "irregular borders",
+      "multiple colors",
+      "diameter >6mm",
+      "changing or itching mole",
+      "bleeding"
+    ],
+    "causes": "Intense or intermittent sun exposure, fair skin, family history, atypical moles, immunosuppression.",
+    "treatment": "Surgical excision, Mohs surgery, immunotherapy, targeted therapy, chemotherapy depending on stage.",
+    "when_to_see_doctor": "Urgently; any suspicious lesion requires immediate professional evaluation. Early detection dramatically improves prognosis."
+  },
+  "monkeypox": {
+    "description": "Viral infection causing fever, swollen lymph nodes, and blistering rash. Less severe than smallpox.",
+    "symptoms": [
+      "fever",
+      "swollen lymph nodes",
+      "muscle aches",
+      "maculopapular rash",
+      "pustules or blisters",
+      "headache"
+    ],
+    "causes": "Orthopoxvirus; spreads through respiratory droplets, direct contact with lesions, or contaminated materials.",
+    "treatment": "Supportive care, isolation, antiviral medications (tecovirimat) for severe cases or immunocompromised patients.",
+    "when_to_see_doctor": "Immediately if symptoms develop; isolation is critical to prevent spread. Vaccination available for high-risk contacts."
+  },
+  "normal": {
+    "description": "Healthy skin without disease, inflammation, or abnormalities. Maintain proper skincare and sun protection.",
+    "symptoms": [
+      "no symptoms",
+      "clear skin",
+      "normal skin texture",
+      "no rashes or lesions"
+    ],
+    "causes": "Healthy skin condition; maintained by good hygiene, hydration, sun protection, and balanced lifestyle.",
+    "treatment": "Regular skincare (cleanse, moisturize, sunscreen), healthy diet, adequate sleep, stress management.",
+    "when_to_see_doctor": "Regular skin check-ups recommended annually to monitor for changes or new lesions."
+  },
+  "pneumonia": {
+    "description": "Lung infection causing inflammation of air sacs (alveoli). Can be bacterial, viral, or fungal.",
+    "symptoms": [
+      "cough with phlegm",
+      "fever",
+      "chest pain",
+      "shortness of breath",
+      "chills",
+      "fatigue"
+    ],
+    "causes": "Bacterial (Streptococcus pneumoniae), viral (influenza, COVID-19), or fungal infection; risk increases with age or compromised immunity.",
+    "treatment": "Antibiotics (if bacterial), antivirals (if viral), oxygen therapy, fever management, rest, and hydration.",
+    "when_to_see_doctor": "Urgently if breathing difficulty, high fever, or chest pain. Pneumonia can be life-threatening; seek immediate care."
+  },
+  "psoriasis": {
+    "description": "Chronic autoimmune skin condition causing red, scaly patches. Non-contagious but can be debilitating.",
+    "symptoms": [
+      "red patches with silver scales",
+      "itching and burning",
+      "thick or ridged nails",
+      "joint pain",
+      "skin plaques"
+    ],
+    "causes": "Autoimmune response; triggers include stress, infections, certain medications, cold weather, skin injuries.",
+    "treatment": "Topical corticosteroids, retinoids, calcineurin inhibitors, phototherapy, systemic medications for severe cases.",
+    "when_to_see_doctor": "For diagnosis and ongoing management; regular follow-ups help optimize treatment and prevent complications."
+  },
+  "ringworm": {
+    "description": "Common fungal infection causing ring-shaped rash. Highly contagious; often acquired from animals or contaminated surfaces.",
+    "symptoms": [
+      "circular red rash",
+      "itching",
+      "scaling",
+      "ring-like appearance",
+      "spreading outward"
+    ],
+    "causes": "Dermatophyte fungi; spreads through direct contact, fomites (objects), or infected animals.",
+    "treatment": "Antifungal creams (miconazole, terbinafine), oral antifungals for extensive infections, proper hygiene, and avoid sharing personal items.",
+    "when_to_see_doctor": "If rash spreads, doesn't improve with OTC treatment, or affects nails/scalp. Confirmation of fungal infection is important."
+  },
+  "vascular_lesion": {
+    "description": "Abnormal collections of blood vessels visible on the skin, appearing as red or purple marks. Often benign.",
+    "symptoms": [
+      "red or purple marks",
+      "blanches with pressure",
+      "may be raised or flat",
+      "typically painless",
+      "stable appearance"
+    ],
+    "causes": "Congenital (present from birth), developmental, or acquired due to trauma, sun exposure, or medical conditions.",
+    "treatment": "No treatment needed unless cosmetically bothersome. Options include laser therapy, sclerotherapy, or surgical removal.",
+    "when_to_see_doctor": "For diagnosis confirmation and if cosmetic removal is desired. Generally not urgent unless causing symptoms."
+  },
+  "fungal_infection": {
+    "description": "Infection caused by fungi, commonly affecting skin, nails, or mucous membranes. Can be superficial or systemic.",
+    "symptoms": [
+      "itching",
+      "redness",
+      "scaling",
+      "discoloration",
+      "cracking",
+      "burning sensation"
+    ],
+    "causes": "Various fungi; warm, moist environments promote growth; increased risk with weakened immunity or antibiotics.",
+    "treatment": "Antifungal medications (topical or oral), maintain dry environment, avoid sharing personal items, antifungal powder if needed.",
+    "when_to_see_doctor": "If widespread, doesn't improve with OTC treatment, or affects vulnerable areas. Prescription antifungals may be necessary."
+  },
+  "bacterial_infection": {
+    "description": "Skin infection caused by bacteria, typically following cuts, insect bites, or open wounds.",
+    "symptoms": [
+      "redness",
+      "warmth",
+      "swelling",
+      "pus",
+      "pain or tenderness",
+      "possible fever"
+    ],
+    "causes": "Staphylococcus or Streptococcus bacteria entering through broken skin; poor wound hygiene increases risk.",
+    "treatment": "Clean wound, apply antibiotic ointment, antibiotics if needed, pain management, wound dressing.",
+    "when_to_see_doctor": "If signs of infection worsen, fever develops, or lymph nodes swell. Oral antibiotics may be necessary."
+  },
+  "allergic_dermatitis": {
+    "description": "Skin inflammation caused by allergic reaction to substances like plants, metals, cosmetics, or medications.",
+    "symptoms": [
+      "rash",
+      "itching",
+      "redness",
+      "swelling",
+      "blisters or oozing",
+      "burning sensation"
+    ],
+    "causes": "Contact with allergens (poison ivy, nickel, fragrances, latex), or systemic allergic reactions.",
+    "treatment": "Avoid triggers, cool compresses, hydrocortisone cream, antihistamines, topical corticosteroids if severe.",
+    "when_to_see_doctor": "If severe, spreading, affecting face or genitals, or associated with difficulty breathing. Patch testing may help identify allergen."
+  },
+  "viral_wart": {
+    "description": "Common, benign skin growth caused by human papillomavirus (HPV). Usually harmless but contagious.",
+    "symptoms": [
+      "firm, raised bumps",
+      "rough texture",
+      "flesh-colored or darker",
+      "painless usually",
+      "may cluster"
+    ],
+    "causes": "Human papillomavirus (HPV) transmitted through direct skin contact; more common if skin is damaged.",
+    "treatment": "Often resolve on their own; if persistent, options include cryotherapy, salicylic acid, laser, or surgical removal.",
+    "when_to_see_doctor": "If warts spread, cause pain, or don't resolve in 2 years. Genital warts require immediate medical attention."
+  },
+  "sunburn": {
+    "description": "Acute skin inflammation from excessive UV radiation exposure. Can lead to premature aging and skin cancer.",
+    "symptoms": [
+      "red, painful skin",
+      "burning sensation",
+      "peeling",
+      "blistering (severe)",
+      "fever or chills (severe)"
+    ],
+    "causes": "Prolonged unprotected sun exposure; increased risk with fair skin, high altitude, or reflective surfaces.",
+    "treatment": "Cool baths, hydration, moisturizers, acetaminophen or ibuprofen, avoid further sun exposure, wear protective clothing.",
+    "when_to_see_doctor": "If severe blistering, fever, or extensive burns occur. Sunscreen SPF 30+ and protective clothing prevent future burns."
+  }
+}

@@ -1,0 +1,17 @@
+Acne_Rosacea
+Actinic_Keratoses
+Basal_Cell_Carcinoma
+Benign_Keratosis
+Chickenpox
+Dermatofibroma
+Diabetic_Retinopathy
+Eczema
+Measles
+Melanocytic_Nevi
+Melanoma
+Monkeypox
+Normal
+Pneumonia
+Psoriasis
+Ringworm
+Vascular_Lesion

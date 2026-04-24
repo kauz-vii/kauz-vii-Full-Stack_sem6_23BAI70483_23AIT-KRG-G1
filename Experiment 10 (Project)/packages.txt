@@ -1,0 +1,7 @@
+libportaudio2
+libportaudiocpp0
+portaudio19-dev
+libasound-dev
+python3-pyaudio
+libgl1-mesa-glx
+libglib2.0-0

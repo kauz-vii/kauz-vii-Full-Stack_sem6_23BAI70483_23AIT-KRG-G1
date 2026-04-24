@@ -1,0 +1,17 @@
+streamlit
+torch
+torchvision
+deep-translator
+Pillow
+numpy<2
+opencv-python<4.12
+kagglehub
+pandas
+scikit-learn
+supabase
+python-dotenv
+sentence-transformers
+SpeechRecognition
+langdetect
+ollama
+# Note: PyAudio might be required for some voice features but can be tricky to install in all environments
