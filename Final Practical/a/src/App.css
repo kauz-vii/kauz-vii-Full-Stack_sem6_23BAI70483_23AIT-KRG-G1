@@ -1,0 +1,54 @@
+:root {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f7fb;
+  color: #1f2937;
+}
+
+.app-shell {
+  max-width: 800px;
+  margin: 32px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: #0f766e;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 8px 0 16px;
+}
+
+button:hover {
+  background: #115e59;
+}
+
+.list-wrapper {
+  border-top: 1px solid #dbe3ef;
+  padding-top: 12px;
+}
+
+.item-list {
+  margin: 0;
+  padding-left: 20px;
+  max-height: 360px;
+  overflow: auto;
+}
+
+.item-list li {
+  padding: 2px 0;
+}
